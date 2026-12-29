@@ -15,7 +15,7 @@ const (
 	ForbidMutexCheck = "forbid-mutex"
 )
 
-func NewAnalyzer() *analysis.Analyzer {
+func New() *analysis.Analyzer {
 	var (
 		emptyLine   bool
 		forbidMutex bool
